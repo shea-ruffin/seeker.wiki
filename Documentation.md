@@ -6,16 +6,25 @@ Features:
 - The relative displacement to the object is published as a ROS geometry_msgs/Vector3 message to the /displacement topic
 
 Set Up:
+
 To set up the catkin workspace - 
+
 mkdir -p ~/catkin_ws/src
+
 cd ~/catkin_ws
+
 catkin_make
+
 source devel/setup.bash
 
 To clone the repository - 
+
 cd src
+
 git clone https://github.com/shea-ruffin/seeker.git
+
 cd ..
+
 catkin_make
 
 Future Modifications:
